@@ -1,4 +1,4 @@
-## Hi there 👋
+## Greetings
 [![SadServers Level](https://img.shields.io/badge/SadServers-Master-FF6D00?style=for-the-badge&labelColor=FFC400&logo=kubernetes&logoColor=1A237E&logoSize=auto)](https://sadservers.com)
 <!--
 **dadayasho/dadayasho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
